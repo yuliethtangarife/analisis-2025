@@ -1,0 +1,25 @@
+shipment_id,product_id,warehouse,units,status,date
+S001,P001,Bodega Centro,10,Entregado,2025-01-05
+S002,P002,bodega norte,5,Retrasado,2025-01-06
+S003,P001,Bodega Centro,null,En Tránsito,2025-01-07
+S004,P003,Bodega Sur,8,Retrasado,2025-01-08
+S005,P004,Bodega Norte,12,Entregado,2025-01-09
+S006,P005,Bodega Norte,7,entregado,2025-01-10
+S007,P006,Bodega Sur,2,Retrasado,2025-01-11
+S008,P007,Bodega Centro,20,En tránsito,2025-01-12
+S009,P008,Bodega Sur,15,Entregado,2025-01-13
+S010,P009,Bodega Norte,null,Pendiente,2025-01-14
+S011,P010,Bodega Centro,9,Retrasado,2025-01-15
+S012,P011,Bodega Sur,3,Entregado,2025-01-16
+S013,P012,bodega norte,6,Retrasado,2025-01-17
+S014,P013,Bodega Centro,11,En Tránsito,2025-01-18
+S015,P014,Bodega Sur,4,Entregado,2025-01-19
+S016,P015,Bodega Norte,13,Retrasado,2025-01-20
+S017,P016,Bodega Centro,null,Cancelado,2025-01-21
+S018,P017,Bodega Sur,5,Retrasado,2025-01-22
+S019,P018,Bodega Norte,14,Entregado,2025-01-23
+S020,P019,Bodega Centro,16,Retrasado,2025-01-24
+S021,P020,Bodega Sur,1,Entregado,2025-01-25
+S022,P021,Bodega Centro,7,En tránsito,2025-01-26
+S023,P022,Bodega Norte,10,Retrasado,2025-01-27
+S024,P001,Bodega Centro,3,Entregado,2025-01-28

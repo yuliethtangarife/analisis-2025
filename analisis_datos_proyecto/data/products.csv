@@ -1,0 +1,23 @@
+product_id,name,category,price,stock
+P001, Camisa Polo ,Ropa,$25.00,50
+P002,Jeans,Ropa,$40.5,120
+P003,ZAPATOS DEPORTIVOS,Calzado,$60,80
+P004,gorra,Accesorios,$12.00,200
+P005,Bolso Mujer,Accesorios,$35.75,null
+P006,Chaqueta,Ropa,$85.00,30
+P007,Calcetines ,Ropa,$5.00,300
+P008,Sandalias,Calzado,$20.0,150
+P009,Cinturón,Accesorios,$15,60
+P010,Blusa,Ropa,25,90
+P011,Vestido,Ropa,$55.00,45
+P012,bikini,Ropa,$18.00,null
+P013,Tenis running,Calzado,$75.00,60
+P014,Zapatos formales,Calzado,NULL,40
+P015,Bufanda,Accesorios,$8.00,120
+P016,Guantes,Accesorios,$9.5,85
+P017,Sombrero,Accesorios,$14.00,null
+P018,Shorts,Ropa,$22.00,110
+P019,Camiseta deportiva,Ropa,$20,130
+P020,Bota montaña,Calzado,$120.00,25
+P021,ZAPATOS CASUALES,Calzado,$45.00,70
+P022,  Polo Manga Larga,Ropa,$28.00,95
